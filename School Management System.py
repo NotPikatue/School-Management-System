@@ -107,6 +107,4 @@ class School:
 UA = School('UA', 100)
 UA.register('izuku', 'midoria', 1, '1a', ['maths','physics', 'chemistry', 'history'])
 UA.register('katuski', 'bakugo', 1, '1a', ['maths','physics', 'chemistry', 'history'])
-UA.subject_search('Maths')
-
 print(UA.subject_count('maths'))
